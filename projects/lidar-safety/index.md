@@ -38,11 +38,13 @@ Die Sicherheitsarchitektur wurde erfolgreich auf dem Rover ARES implementiert.
 
 In den durchgeführten Fahrversuchen führten erkannte Hindernisse zu automatischen Geschwindigkeitsreduktionen beziehungsweise Schutzstopps. In den untersuchten Szenarien konnten dadurch Kollisionen verhindert werden.
 
+![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/' | relative_url }})
+
 Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekterkennung und sicherheitsorientierter Robotiksoftware in einem realen mobilen Robotersystem.
 
 ---
 
-## Projekteinblicke
+## Projekteinblicke/ Demonstration
 
 ![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/ARES drive outside short.mp4' | relative_url }})
 
