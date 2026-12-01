@@ -44,9 +44,9 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ## Projekteinblicke
 
-![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/ares-rover.jpg' | relative_url }})
+![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/ARES drive outside short.mp4' | relative_url }})
 
-<!-- VIDEO: Demonstration der Sicherheitsreaktion -->
+![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/safety_on_v10_run01_short.mp4' | relative_url }})
 
 ---
 
