@@ -11,41 +11,45 @@ permalink: /projects/lidar-safety/
 
 **Bachelorarbeit | Rover ARES – Robotik-Club FRoST**
 
-**Technologien:** ROS2 · Python · C++ · NVIDIA Jetson · 3D-LiDAR · Computer Vision
+**Technologien:** ROS2 · Python · C++ · 3D-LiDAR · NVIDIA Jetson · Computer Vision
 
 ---
 
-## Projektübersicht
+<!-- FOTO 1: Rover ARES -->
+
+## Das Projekt
 
 Im Rahmen meiner Bachelorarbeit entwickelte und evaluierte ich eine Echtzeit-Sicherheitsarchitektur für den mobilen Rover ARES.
 
-Ziel des Projekts war es, mithilfe von 3D-LiDAR-Daten Hindernisse in der Umgebung zu erkennen, potenzielle Kollisionsrisiken zu bewerten und automatisch geeignete Schutzmaßnahmen einzuleiten.
+Ziel war es, mithilfe von 3D-LiDAR-Daten Hindernisse in der Umgebung zu erkennen, potenzielle Kollisionsrisiken zu bewerten und geeignete Sicherheitsreaktionen automatisch auszulösen.
 
-<!-- Projektfoto hier einfügen -->
+Die entwickelte Lösung verbindet KI-gestützte Objekterkennung mit einer modularen Sicherheitslogik und wurde auf einem realen Robotersystem implementiert.
 
-## Meine Aufgaben und Beiträge
+## Mein Beitrag
 
-- Entwicklung einer modularen Sicherheitsarchitektur auf Basis von ROS2.
-- Integration von KI-gestützter 3D-Objekterkennung und Risikobewertung.
-- Umsetzung automatischer Sicherheitsreaktionen durch Anpassung der Fahrbefehle.
-- Experimentelle Evaluation der Sicherheitsfunktionen unter realen Fahrbedingungen.
+- **Systementwicklung:** Konzeption, Implementierung und Integration einer modularen Sicherheitsarchitektur in ROS2.
+- **Robot Perception:** Einbindung einer KI-gestützten 3D-Objekterkennung sowie ergänzender Hinderniserkennung.
+- **Sicherheitsfunktionen:** Entwicklung einer Risikobewertung zur automatischen Anpassung der Fahrbefehle.
+- **Evaluation:** Durchführung und Auswertung kontrollierter Fahrversuche zur Überprüfung der Sicherheitsreaktionen.
 
-## Projektergebnis
+## Ergebnis
 
 Die Sicherheitsarchitektur wurde erfolgreich auf dem Rover ARES implementiert.
 
-In kontrollierten Fahrversuchen konnten erkannte Hindernisse automatische Geschwindigkeitsreduktionen beziehungsweise Schutzstopps auslösen. In den untersuchten Testszenarien wurden Kollisionen verhindert.
+In den durchgeführten Fahrversuchen führten erkannte Hindernisse zu automatischen Geschwindigkeitsreduktionen beziehungsweise Schutzstopps. In den untersuchten Szenarien konnten dadurch Kollisionen verhindert werden.
 
-Das Projekt verbindet Robot Perception, KI-basierte Objekterkennung und sicherheitsorientierte Softwareentwicklung in einem realen Robotersystem.
-
-## Projekteinblicke
-
-<!-- Hier 2–3 ausgewählte Bilder ergänzen -->
-
-<!-- Hier optional ein Demonstrationsvideo verlinken -->
+Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekterkennung und sicherheitsorientierter Robotiksoftware in einem realen mobilen Robotersystem.
 
 ---
 
-*Weitere technische Details zur Umsetzung und Evaluation erläutere ich gerne im persönlichen Gespräch.*
+## Projekteinblicke
+
+<!-- FOTO 2: RViz2-Visualisierung der Objekterkennung -->
+
+<!-- VIDEO: Demonstration der Sicherheitsreaktion -->
+
+---
+
+*Weitere technische Details zum Systemdesign und zur Evaluation erläutere ich gerne im persönlichen Gespräch.*
 
 [← Zurück zum Portfolio]({{ '/' | relative_url }})
