@@ -15,7 +15,7 @@ permalink: /projects/lidar-safety/
 
 ---
 
-<!-- FOTO 1: Rover ARES -->
+![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Rover_with_LiDAR.jpg' | relative_url }})
 
 ## Das Projekt
 
@@ -44,7 +44,7 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ## Projekteinblicke
 
-<!-- FOTO 2: RViz2-Visualisierung der Objekterkennung -->
+![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/ares-rover.jpg' | relative_url }})
 
 <!-- VIDEO: Demonstration der Sicherheitsreaktion -->
 
