@@ -47,23 +47,23 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Bereiche beim Fahren.JPG' | relative_url }})
 
-*Der Abstand zwischen dem ARES-Rover und einem Hindernis vorne wird in Bereichen unterteilt. Die Präsenz vom Hindernis in den verschiedenen Bereichen lösen unterschiedliche Sicherheitsreaktionen*
+*Der Abstand zwischen dem ARES-Rover und einem Hindernis vorne wird in Bereichen unterteilt. Die Präsenz von Hindernissen in den verschiedenen Bereichen löst unterschiedliche Sicherheitsreaktionen aus.*
 
 ### RViz2-Visualisierung der erkannten Hindernisse
 
 <video controls preload="metadata" playsinline
        style="width: 100%; max-width: 900px;">
-  <source src="https://ronywilly20.github.io/projects/lidar-safety/images/ARES%20drive%20outside%20short.mp4"
+  <source src="/projects/lidar-safety/images/ARES%20drive%20outside%20short.mp4"
           type="video/mp4">
 </video>
 
-*Demonstration der Detektion von Hindernissen im Sichtfeld des 3D-LiDAR-Sensors*
+*Demonstration der Detektion von Hindernissen im Sichtfeld des 3D-LiDAR-Sensors.*
 
 ### Demonstration der Sicherheitsreaktion
 
 <video controls preload="metadata" playsinline
-       style="width: 100%; max-width: 900px;">
-  <source src="https://ronywilly20.github.io/projects/lidar-safety/images/safety_on_v10_run01_short.mp4"
+       style="width: 100%; max-width: 900px; max-height: 900px">
+  <source src="/projects/lidar-safety/images/safety_on_v10_run01_short.mp4"
           type="video/mp4">
 </video>
 
