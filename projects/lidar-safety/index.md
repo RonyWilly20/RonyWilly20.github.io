@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme
@@ -9,7 +8,7 @@ permalink: /projects/lidar-safety/
 
 # Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme
 
-**Bachelorarbeit | Rover ARES – Robotik-Club FRoST**
+**Bachelorarbeit** | **Rover ARES – Robotik-Club FRoST**
 
 **Technologien:** ROS2 · Python · C++ · 3D-LiDAR · NVIDIA Jetson · Computer Vision
 
@@ -48,6 +47,8 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Bereiche beim Fahren.JPG' | relative_url }})
 
+*Der Abstand zwischen dem ARES-Rover und einem Hindernis vorne wird in Bereichen unterteilt. Die Präsenz vom Hindernis in den verschiedenen Bereichen lösen unterschiedliche Sicherheitsreaktionen*
+
 ### RViz2-Visualisierung der erkannten Hindernisse
 
 <video controls preload="metadata" playsinline
@@ -60,9 +61,10 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ### Demonstration der Sicherheitsreaktion
 
-<video width="100%" controls preload="metadata">
-  <source src="{{ '/projects/lidar-safety/videos/safety_on_v10_run01_short.mp4' | relative_url }}" type="video/mp4">
-  Dein Browser unterstützt dieses Video nicht.
+<video controls preload="metadata" playsinline
+       style="width: 100%; max-width: 900px;">
+  <source src="https://ronywilly20.github.io/projects/lidar-safety/images/safety_on_v10_run01_short.mp4"
+          type="video/mp4">
 </video>
 
 *Demonstration der automatischen Sicherheitsreaktion des Rovers ARES.*
