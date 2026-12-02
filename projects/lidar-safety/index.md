@@ -51,7 +51,11 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ### RViz2-Visualisierung der erkannten Hindernisse
 
-<video controls preload="metadata" playsinline
+<video controls
+       controlsList="nodownload"
+       disablePictureInPicture
+       preload="metadata" 
+       playsinline
        style="width: 100%; max-width: 900px;">
   <source src="/projects/lidar-safety/images/ARES%20drive%20outside%20short.mp4"
           type="video/mp4">
@@ -61,8 +65,12 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ### Demonstration der Sicherheitsreaktion
 
-<video controls preload="metadata" playsinline
-       style="width: 100%; max-width: 900px; max-height: 900px">
+<video controls
+       controlsList="nodownload"
+       disablePictureInPicture
+       preload="metadata" 
+       playsinline
+       style="width: 100%; max-width: 900px; height: 400px; object-fit: contain;">
   <source src="/projects/lidar-safety/images/safety_on_v10_run01_short.mp4"
           type="video/mp4">
 </video>
