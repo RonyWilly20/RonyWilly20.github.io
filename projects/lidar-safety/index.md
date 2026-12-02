@@ -52,7 +52,7 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 <video controls preload="metadata" playsinline
        style="width: 100%; max-width: 900px;">
-  <source src="https://DEIN-USERNAME.github.io/projects/lidar-safety/videos/ARES%20drive%20outside%20short.mp4"
+  <source src="https://ronywilly20.github.io/projects/lidar-safety/images/ARES%20drive%20outside%20short.mp4"
           type="video/mp4">
 </video>
 
