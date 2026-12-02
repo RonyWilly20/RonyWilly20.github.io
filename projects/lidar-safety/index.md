@@ -50,10 +50,15 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ### RViz2-Visualisierung der erkannten Hindernisse
 
-<video width="100%" controls preload="metadata">
-  <source src="{{ '/projects/lidar-safety/videos/ARES drive outside short.mp4' | relative_url }}" type="video/mp4">
-  Dein Browser unterstützt dieses Video nicht.
+
+<video
+  src="{{ '/projects/lidar-safety/videos/ARES drive outside short.mp4' | relative_url }}"
+  width="100%"
+  controls
+  preload="auto"
+  playsinline>
 </video>
+
 
 *Demonstration der Detektion von Hindernissen im Sichtfeld des 3D-LiDAR-Sensors*
 
