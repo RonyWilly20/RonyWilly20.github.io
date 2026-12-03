@@ -16,6 +16,8 @@ permalink: /projects/lidar-safety/
 
 ![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Rover_with_LiDAR.jpg' | relative_url }})
 
+*ARES (Advanced Robotic Exploration System) vom FRoST-Team*
+
 ## Das Projekt
 
 Im Rahmen meiner Bachelorarbeit entwickelte und evaluierte ich eine Echtzeit-Sicherheitsarchitektur für den mobilen Rover ARES.
@@ -71,7 +73,7 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
        preload="metadata" 
        playsinline
        style="width: 100%; max-width: 900px; height: 400px; object-fit: contain;">
-  <source src="/projects/lidar-safety/images/safety_on_v10_run01_short.mp4"
+  <source src="/projects/lidar-safety/images/Safety Architecture On.mp4"
           type="video/mp4">
 </video>
 
