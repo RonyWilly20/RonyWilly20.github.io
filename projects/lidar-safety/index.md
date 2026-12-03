@@ -14,7 +14,11 @@ permalink: /projects/lidar-safety/
 
 ---
 
-![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Rover_with_LiDAR.jpg' | relative_url }})
+
+<img
+  src="/projects/lidar-safety/images/Rover_with_LiDAR.jpg"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
 
 *ARES (Advanced Robotic Exploration System) vom FRoST-Team*
 
@@ -63,7 +67,7 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
           type="video/mp4">
 </video>
 
-*Demonstration der Detektion von Hindernissen im Sichtfeld des 3D-LiDAR-Sensors.*
+*Demonstration der Detektion von Hindernissen im Sichtfeld des 3D-LiDAR-Sensors in RViZ.*
 
 ### Demonstration der Sicherheitsreaktion
 
