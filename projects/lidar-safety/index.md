@@ -51,7 +51,10 @@ Das Projekt demonstriert die Integration von 3D-Wahrnehmung, KI-basierter Objekt
 
 ### Definierte Bereiche zwischen dem ARES-Rover und einem Hindernis
 
-![Rover ARES mit 3D-LiDAR-Sensor]({{ '/projects/lidar-safety/images/Bereiche beim Fahren.JPG' | relative_url }})
+<img
+  src="/projects/lidar-safety/images/Bereiche beim Fahren.JPG"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 900px; height: auto;">
 
 *Der Abstand zwischen dem ARES-Rover und einem Hindernis vorne wird in Bereichen unterteilt. Die Präsenz von Hindernissen in den verschiedenen Bereichen löst unterschiedliche Sicherheitsreaktionen aus.*
 
