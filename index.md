@@ -75,6 +75,8 @@ Die Integration ermöglicht die Bereitstellung und Visualisierung von Energiedat
 
 **Schwerpunkte:** Robotiksoftware, Systemintegration, Kommunikationsmiddleware, CAN/CANopen, Netzwerktests und Datenvisualisierung.
 
+[Projekt im Detail ansehen](/projects/zenoh-canopen/)
+
 ---
 
 ### 03 | Sprachgesteuerte Mensch-Roboter-Interaktion
