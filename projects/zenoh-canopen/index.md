@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: ROS2-Integration des Rover Energy Systems und Zenoh-Evaluation
@@ -9,7 +8,7 @@ permalink: /projects/zenoh-canopen/
 
 # ROS2-Integration des Rover Energy Systems und Evaluation von Zenoh
 
-**Mechatronikprojekt** | **Robotik-Club FRoST**
+**Mechatronikprojekt \| Robotik-Club FRoST**
 
 **Technologien:** ROS2 · Python · CAN/CANopen · Zenoh · PyQt6 · Ethernet/WLAN
 
