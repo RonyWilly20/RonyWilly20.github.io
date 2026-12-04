@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Robotics Engineering Portfolio
@@ -7,7 +6,7 @@ title: Robotics Engineering Portfolio
 # Robotics Engineering Portfolio
 Author: William K.
 
-**Robotik | Robot Perception | Computer Vision | Machine Learning**
+**Robotik** | **Robot Perception** | **Computer Vision** | **Machine Learning**
 
 ## Über mich
 
