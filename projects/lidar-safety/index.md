@@ -8,7 +8,7 @@ permalink: /projects/lidar-safety/
 
 # Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme
 
-**Bachelorarbeit** | **Rover ARES – Robotik-Club FRoST**
+**Bachelorarbeit \| Robotik-Club FRoST**
 
 **Technologien:** ROS2 · Python · C++ · 3D-LiDAR · NVIDIA Jetson · Computer Vision
 
