@@ -14,6 +14,8 @@ permalink: /projects/zenoh-canopen/
 
 ---
 
+**Energy Monitoring and Distribution Modules (EMDM) sind für die Verteilung und Steuerung der elektrischen Energie einzelner Komponenten zuständig. Sie ermöglichen die Messung von Spannung, Strom sowie die Erfassung des Energieverbrauchs**
+
 ## Das Projekt
 
 Im Rahmen meines Mechatronikprojekts beschäftigte ich mich mit der Integration des Rover Energy Systems (RES) in die ROS2-basierte Kommunikationsumgebung des FRoST-Rovers.
