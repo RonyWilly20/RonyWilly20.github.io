@@ -50,9 +50,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/EMDM-Widget Flowchart.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 500px; height: auto;">
+  style="width: 100%; max-width: 900px; height: auto;">
 
-** Beschreibung**
+*Beschreibung*
 
 ### Darstellung des EMDM-Widgets in der Groundstation-Applikation
   
@@ -60,9 +60,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/Groundstation_final.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 500px; height: auto;">
+  style="width: 100%; max-width: 900px; height: auto;">
 
-** Beschreibung**
+*Beschreibung*
 
 ### Versuchsaufbau der Zenohtest über WLAN und Ethernet
 
@@ -70,9 +70,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/Versuchsaufbau Zenohtests.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 500px; height: auto;">
+  style="width: 100%; max-width: 900px; height: auto;">
 
-** Beschreibung**
+*Beschreibung*
 
 <!-- Optional: Ergebnisgrafik oder Demonstrationsvideo -->
 
@@ -81,9 +81,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/Testergebnisse 20ms_5pt_Störung_Ethernet.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 500px; height: auto;">
+  style="width: 100%; max-width: 900px; height: auto;">
 
-** Beschreibung**
+*Beschreibung*
 ---
 
 *Weitere technische Details zur Implementierung und Evaluation erläutere ich gerne im persönlichen Gespräch.*
