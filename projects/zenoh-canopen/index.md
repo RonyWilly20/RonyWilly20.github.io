@@ -52,7 +52,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
   alt="Rover ARES mit 3D-LiDAR-Sensor"
   style="width: 100%; max-width: 1200px; height: auto;">
 
-*Das EMDM-Widget wurde mithilfe von PyQt6 in die bestehende Groundstation integriert. Die RES-Daten werden über ROS2-Topics empfangen und tabellarisch sowie grafisch in Echtzeit dargestellt. Die Datenverarbeitung und die Benutzeroberfläche laufen in separaten Threads. Zusätzlich ermöglicht das Widget die Steuerung der EMDM-Module sowie die Aufzeichnung der Messdaten.*
+*Das EMDM-Widget wurde mithilfe von PyQt6 in die bestehende Groundstation integriert. Die RES-Daten werden über ROS2-Topics empfangen und tabellarisch sowie grafisch in Echtzeit dargestellt.*
+
+*Die Datenverarbeitung und die Benutzeroberfläche laufen in separaten Threads. Zusätzlich ermöglicht das Widget die Steuerung der EMDM-Module sowie die Aufzeichnung der Messdaten.*
 
 ### Darstellung des EMDM-Widgets in der Groundstation-Applikation
   
@@ -93,7 +95,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
   
 *Bei diesem Test wurde künstlich eine zusätzliche Latenz von 20 ms sowie eine Paketverlustrate von 5 % erzeugt, um das Verhalten von Zenoh unter gestörten Netzwerkbedingungen zu untersuchen.*
 
-*Die ursprünglichen Testkonfigurationen von 50 kB bei 100 Hz und 0,5 MB bei 10 Hz erwiesen sich unter diesen Bedingungen als instabil beziehungsweise nicht funktionsfähig. Anschließend wurden alternative Kombinationen aus Paketgröße und Publikationsfrequenz untersucht, um trotz der Netzwerkstörung eine möglichst stabile Kommunikation zu ermöglichen.*
+*Die ursprünglichen Testkonfigurationen von 50 kB bei 100 Hz und 0,5 MB bei 10 Hz erwiesen sich unter diesen Bedingungen als instabil beziehungsweise nicht funktionsfähig.*
+
+*Anschließend wurden alternative Kombinationen aus Paketgröße und Publikationsfrequenz untersucht, um trotz der Netzwerkstörung eine möglichst stabile Kommunikation zu ermöglichen.*
 
 ---
 
