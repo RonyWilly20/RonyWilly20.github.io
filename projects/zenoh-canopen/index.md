@@ -14,6 +14,11 @@ permalink: /projects/zenoh-canopen/
 
 ---
 
+<img
+  src="/projects/zenoh-canopen/images/emdm_picture.jpg"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
+
 **Energy Monitoring and Distribution Modules (EMDM) sind für die Verteilung und Steuerung der elektrischen Energie einzelner Komponenten zuständig. Sie ermöglichen die Messung von Spannung, Strom sowie die Erfassung des Energieverbrauchs**
 
 ## Das Projekt
@@ -40,12 +45,45 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 
 ## Projekteinblicke
 
-<!-- Bild 1: Rover Energy System oder Versuchsaufbau -->
+### Design des EMDM-Widgets
 
+<img
+  src="/projects/zenoh-canopen/images/EMDM-Widget Flowchart.JPG"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
+
+** Beschreibung**
+
+### Darstellung des EMDM-Widgets in der Groundstation-Applikation
+  
 <!-- Bild 2: Screenshot des entwickelten EMDM-Widgets -->
+<img
+  src="/projects/zenoh-canopen/images/Groundstation_final.JPG"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
+
+** Beschreibung**
+
+### Versuchsaufbau der Zenohtest über WLAN und Ethernet
+
+<!-- Bild 1: Rover Energy System oder Versuchsaufbau -->
+<img
+  src="/projects/zenoh-canopen/images/Versuchsaufbau Zenohtests.JPG"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
+
+** Beschreibung**
 
 <!-- Optional: Ergebnisgrafik oder Demonstrationsvideo -->
 
+### Ergebnisse der Zenohtest über WLAN und Ethernet
+
+<img
+  src="/projects/zenoh-canopen/images/Testergebnisse 20ms_5pt_Störung_Ethernet.JPG"
+  alt="Rover ARES mit 3D-LiDAR-Sensor"
+  style="width: 100%; max-width: 500px; height: auto;">
+
+** Beschreibung**
 ---
 
 *Weitere technische Details zur Implementierung und Evaluation erläutere ich gerne im persönlichen Gespräch.*
