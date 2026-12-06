@@ -63,9 +63,13 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
   style="width: 100%; max-width: 1200px; height: auto;">
 
 *• Das EMDM-Widget stellt die Energieparameter der einzelnen EMDM-Nodes in zeitlicher Reihenfolge tabellarisch dar.*
+
 *• Der Statusbereich zeigt die einzelnen Betriebszustände sowie den Gesamtstatus an und ermöglicht über drei Bedienelemente die Steuerung der Bestromung.* 
+
 *• Zwei weitere Bedienelemente dienen der Datenspeicherung als CSV und ROS2-Bag.* 
+
 *• Die Plot-Visualisierung stellt die Messwerte als Zeitreihen dar, wobei Checkboxen die gezielte Auswahl der anzuzeigenden Messgrößen ermöglichen.*
+
 *• Diagnosemeldungen dienen der Echtzeitüberwachung der Systemzustände.*
 
 ### Versuchsaufbau der Zenohtest über WLAN und Ethernet
@@ -87,8 +91,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
   alt="Rover ARES mit 3D-LiDAR-Sensor"
   style="width: 100%; max-width: 900px; height: auto;">
   
-*Bei diesem Test wurde künstlich eine zusätzliche Latenz von 20 ms sowie eine Paketverlustrate von 5 % erzeugt, um das Verhalten von Zenoh unter gestörten Netzwerkbedingungen zu untersuchen. 
-Die ursprünglichen Testkonfigurationen von 50 kB bei 100 Hz und 0,5 MB bei 10 Hz erwiesen sich unter diesen Bedingungen als instabil beziehungsweise nicht funktionsfähig. Anschließend wurden alternative Kombinationen aus Paketgröße und Publikationsfrequenz untersucht, um trotz der Netzwerkstörung eine möglichst stabile Kommunikation zu ermöglichen.*
+*Bei diesem Test wurde künstlich eine zusätzliche Latenz von 20 ms sowie eine Paketverlustrate von 5 % erzeugt, um das Verhalten von Zenoh unter gestörten Netzwerkbedingungen zu untersuchen.*
+
+*Die ursprünglichen Testkonfigurationen von 50 kB bei 100 Hz und 0,5 MB bei 10 Hz erwiesen sich unter diesen Bedingungen als instabil beziehungsweise nicht funktionsfähig. Anschließend wurden alternative Kombinationen aus Paketgröße und Publikationsfrequenz untersucht, um trotz der Netzwerkstörung eine möglichst stabile Kommunikation zu ermöglichen.*
 
 ---
 
