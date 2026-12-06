@@ -19,7 +19,7 @@ permalink: /projects/zenoh-canopen/
   alt="Rover ARES mit 3D-LiDAR-Sensor"
   style="width: 100%; max-width: 500px; height: auto;">
 
-**Energy Monitoring and Distribution Modules (EMDM) sind für die Verteilung und Steuerung der elektrischen Energie einzelner Komponenten zuständig. Sie ermöglichen die Messung von Spannung, Strom sowie die Erfassung des Energieverbrauchs**
+*Energy Monitoring and Distribution Modules (EMDM) sind für die Verteilung und Steuerung der elektrischen Energie einzelner Komponenten zuständig. Sie ermöglichen die Messung von Spannung, Strom sowie die Erfassung des Energieverbrauchs.*
 
 ## Das Projekt
 
@@ -50,9 +50,9 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/EMDM-Widget Flowchart.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 900px; height: auto;">
+  style="width: 100%; max-width: 1200px; height: auto;">
 
-*Beschreibung*
+*Das EMDM-Widget wurde mithilfe von PyQt6 in die bestehende Groundstation integriert. Die RES-Daten werden über ROS2-Topics empfangen und tabellarisch sowie grafisch in Echtzeit dargestellt. Die Datenverarbeitung und die Benutzeroberfläche laufen in separaten Threads. Zusätzlich ermöglicht das Widget die Steuerung der EMDM-Module sowie die Aufzeichnung der Messdaten.*
 
 ### Darstellung des EMDM-Widgets in der Groundstation-Applikation
   
@@ -60,9 +60,13 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
 <img
   src="/projects/zenoh-canopen/images/Groundstation_final.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
-  style="width: 100%; max-width: 900px; height: auto;">
+  style="width: 100%; max-width: 1200px; height: auto;">
 
-*Beschreibung*
+*• Das EMDM-Widget stellt die Energieparameter der einzelnen EMDM-Nodes in zeitlicher Reihenfolge tabellarisch dar.
+• Der Statusbereich zeigt die einzelnen Betriebszustände sowie den Gesamtstatus an und ermöglicht über drei Bedienelemente die Steuerung der Bestromung. 
+• Zwei weitere Bedienelemente dienen der Datenspeicherung als CSV und ROS2-Bag. 
+• Die Plot-Visualisierung stellt die Messwerte als Zeitreihen dar, wobei Checkboxen die gezielte Auswahl der anzuzeigenden Messgrößen ermöglichen. 
+• Diagnosemeldungen dienen der Echtzeitüberwachung der Systemzustände.*
 
 ### Versuchsaufbau der Zenohtest über WLAN und Ethernet
 
@@ -72,18 +76,19 @@ Die Ergebnisse verdeutlichen den Einfluss von Netzwerkbedingungen, Kommunikation
   alt="Rover ARES mit 3D-LiDAR-Sensor"
   style="width: 100%; max-width: 900px; height: auto;">
 
-*Beschreibung*
+*Bei den Zenoh-Tests über Ethernet sind das CM4-System und der Laptop über Ethernet-Kabel mit einem gemeinsamen WLAN-Router verbunden. Bei den WLAN-Tests erfolgt die Kommunikation hingegen drahtlos über einen gemeinsamen Access Point unter Verwendung der Ubiquiti-Antennen.*
 
 <!-- Optional: Ergebnisgrafik oder Demonstrationsvideo -->
 
-### Ergebnisse der Zenohtest über WLAN und Ethernet
+### Ergebnisse der Zenohtest über Ethernet
 
 <img
   src="/projects/zenoh-canopen/images/Testergebnisse 20ms_5pt_Störung_Ethernet.JPG"
   alt="Rover ARES mit 3D-LiDAR-Sensor"
   style="width: 100%; max-width: 900px; height: auto;">
+  
+*Bei diesem Test wurde künstlich eine zusätzliche Latenz von 20 ms sowie eine Paketverlustrate von 5 % erzeugt, um das Verhalten von Zenoh unter gestörten Netzwerkbedingungen zu untersuchen. Die ursprünglichen Testkonfigurationen von 50 kB bei 100 Hz und 0,5 MB bei 10 Hz erwiesen sich unter diesen Bedingungen als instabil beziehungsweise nicht funktionsfähig. Anschließend wurden alternative Kombinationen aus Paketgröße und Publikationsfrequenz untersucht, um trotz der Netzwerkstörung eine möglichst stabile Kommunikation zu ermöglichen.*
 
-*Beschreibung*
 ---
 
 *Weitere technische Details zur Implementierung und Evaluation erläutere ich gerne im persönlichen Gespräch.*
