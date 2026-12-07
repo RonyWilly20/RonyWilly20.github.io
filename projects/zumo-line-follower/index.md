@@ -10,14 +10,14 @@ permalink: /projects/zumo-line-follower/
 
 **Hochschulprojekt \| Teamprojekt (2 Personen)**
 
-**Technologien:** Simulink · Simulink Support Package for Arduino Hardware · Zumo Custom Library · Zumo-Roboter · Reflexionssensoren
+**Technologien:** Simulink · Zumo Custom Library · Zumo-Roboter · Reflexionssensoren
 
 ---
 
   <img
-    src="/projects/zumo-line-follower/images/zumo-robot.jpg"
+    src="/projects/zumo-line-follower/images/Zumo_Roboter.jpg"
     alt="Zumo-Roboter"
-    style="width: 100%; max-width: 450px; height: auto;">
+    style="width: 100%; max-width: 500px; height: auto;">
 
 *Der verwendete Zumo-Roboter.*
 
@@ -53,12 +53,21 @@ Die entwickelten Funktionen wurden erfolgreich auf dem realen Roboter umgesetzt.
 
 <div style="text-align: center;">
   <img
-    src="/projects/zumo-line-follower/images/teststrecke.jpg"
+    src="/projects/zumo-line-follower/images/Fahrstrecke.png"
     alt="Versuchsstrecke mit schmalen und breiten Linien"
-    style="width: 100%; max-width: 550px; height: auto;">
+    style="width: 100%; max-width: 600px; height: auto;">
 </div>
 
 *Versuchsstrecke zur Überprüfung der Linienverfolgung und Streckenerkennung.*
+
+### Implementierung der Funktionen 
+
+  <img
+    src="/projects/zumo-line-follower/images/Gesamtblockschaltbild.JPG"
+    alt="Versuchsstrecke mit schmalen und breiten Linien"
+    style="width: 100%; max-width: 1000px; height: auto;">
+
+*Gesamtblockschaltbild der implementierten Funktionen in Simulink*
 
 ### Demonstration der Robotersteuerung
 
@@ -69,7 +78,7 @@ Die entwickelten Funktionen wurden erfolgreich auf dem realen Roboter umgesetzt.
   playsinline
   style="width: 100%; max-width: 700px; height: 400px; object-fit: contain;">
   <source
-    src="/projects/zumo-line-follower/videos/zumo-demo.mp4"
+    src="/projects/zumo-line-follower/videos/Video line follower.mp4"
     type="video/mp4">
 </video>
 
