@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: Robotics Engineering Portfolio
@@ -180,7 +179,7 @@ title: Robotics Engineering Portfolio
     <article class="portfolio-card">
 
       <img
-        src="/projects/zenoh-canopen/images/DEIN-BILD.jpg"
+        src="/projects/zenoh-canopen/images/emdm_picture.jpg"
         alt="Rover Energy System oder Versuchsaufbau"
         loading="lazy">
 
@@ -212,7 +211,7 @@ title: Robotics Engineering Portfolio
     <article class="portfolio-card">
 
       <img
-        src="/projects/zumo-line-follower/images/zumo-robot.jpg"
+        src="/projects/zumo-line-follower/images/Zumo_Roboter.jpg"
         alt="Zumo-Roboter für autonome Linienverfolgung"
         loading="lazy">
 
