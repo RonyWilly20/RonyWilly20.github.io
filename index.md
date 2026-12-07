@@ -1,134 +1,295 @@
+
 ---
 layout: default
 title: Robotics Engineering Portfolio
 ---
 
-# Robotics Engineering Portfolio
-Author: William K.
+<style>
+.portfolio-home {
+  font-family: inherit;
+}
 
-**Robotik \| Robot Perception \| Computer Vision \| Machine Learning**
+/* Vorstellung */
+.portfolio-intro {
+  text-align: center;
+  margin: 20px 0 42px;
+}
 
-## Über mich
+.portfolio-intro h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
 
-Mein fachlicher Schwerpunkt liegt auf der Entwicklung intelligenter Robotersysteme mit Fokus auf Robotiksoftware, Sensorintegration und KI-gestützte Wahrnehmung.
+.portfolio-subtitle {
+  color: #526579;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
 
-Im Rahmen meines Mechatronikstudiums und meiner Mitarbeit im Robotik-Club FRoST habe ich praktische Erfahrung mit ROS2-basierten Robotersystemen, CAN/CANopen, Kommunikationsmiddleware, 3D-LiDAR-Datenverarbeitung und Sicherheitsarchitekturen gesammelt.
+/* Projektkarten */
+.portfolio-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin: 25px 0 45px;
+}
 
-Meine Projekte verbinden die Entwicklung einzelner Softwarekomponenten mit deren Integration und experimenteller Evaluation auf realen Robotersystemen.
+.portfolio-card {
+  border: 1px solid #dfe5eb;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
 
-Mein Ziel ist es, mich im Bereich Robotik mit Computer Vision und Machine Learning weiter zu spezialisieren und an der Entwicklung intelligenter, autonomer Systeme mitzuwirken.
+.portfolio-card:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.10);
+}
 
----
+.portfolio-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #f3f5f7;
+  display: block;
+}
 
-## Ausgewählte Projekte
+.portfolio-card-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
 
-### 01 | Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme
+.portfolio-card h3 {
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
 
-**Bachelorarbeit**
+.portfolio-card p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
 
-**Offizieller Titel:** Entwicklung und Evaluation einer Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme auf Basis von 3D-LiDAR-Daten
+.portfolio-tech {
+  font-size: 0.82rem !important;
+  color: #64748b;
+  font-weight: 600;
+}
 
-**Technologien:** ROS2, Python, C++, NVIDIA Jetson, 3D-LiDAR, Computer Vision
+.portfolio-link {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
 
-**Projektziel**
+/* Kenntnisse und Kontakt */
+.portfolio-skills {
+  background: #f5f7fa;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
 
-Entwicklung einer Sicherheitsarchitektur, die mithilfe eines 3D-LiDAR-Sensors Objekte und Hindernisse in der Umgebung eines mobilen Roboters erkennt und potenzielle Gefahrensituationen bewertet.
+.portfolio-skills p {
+  margin-bottom: 10px;
+}
 
-**Umsetzung**
+.portfolio-contact {
+  text-align: center;
+  padding: 15px 0 25px;
+}
+</style>
 
-Implementierung einer modularen ROS2-Sicherheitskette zur Verarbeitung von LiDAR-Daten, Objekterkennung, Objektverfolgung und Risikobewertung.
+<div class="portfolio-home">
 
-Auf Grundlage der ermittelten Gefahrensituation werden die Fahrbefehle des Rovers automatisch angepasst, um bei Bedarf eine Geschwindigkeitsreduktion oder einen Schutzstopp auszulösen.
+  <section class="portfolio-intro">
 
-**Ergebnis**
+    <h1>Robotik & intelligente Systeme</h1>
 
-Die Sicherheitsarchitektur wurde auf dem Rover ARES implementiert und in Fahrversuchen evaluiert. Erkannte Hindernisse führten unter den getesteten Bedingungen zu Geschwindigkeitsreduktionen beziehungsweise Schutzstopps, wodurch Kollisionen in den untersuchten Szenarien verhindert wurden.
-
-**Schwerpunkte:** Robot Perception, 3D-Objekterkennung, ROS2, Systemarchitektur, Risikoanalyse und experimentelle Evaluation.
-
-[Projekt im Detail ansehen](projects/lidar-safety/)
-
----
-
-### 02 | Zenoh und CAN/CANopen-Integration in ROS2
-
-**Mechatronikprojekt**
-
-**Offizieller Titel:** Evaluation einer latenzarmen Kommunikations-Middleware für autonome Robotersysteme: Zenoh und CAN/CANopen-Integration in ROS2
-
-**Technologien:** ROS2, Python, Zenoh, DDS, CAN/CANopen, PyQt6
-
-**Projektziel**
-
-Untersuchung einer latenzarmen Kommunikationsmiddleware für mobile Robotersysteme sowie Integration des Rover Energy Systems (RES) in eine ROS2-basierte Kommunikationsarchitektur.
-
-**Umsetzung**
-
-- Inbetriebnahme und Integration eines CAN/CANopen-zu-ROS2-Gateways zur Bereitstellung von Energiedaten.
-- Erweiterung der Groundstation zur Visualisierung und Steuerung von RES-Komponenten.
-- Experimentelle Untersuchung der Kommunikationsleistung von Zenoh und DDS unter unterschiedlichen Netzwerkbedingungen.
-
-**Ergebnis**
-
-Die Integration ermöglicht die Bereitstellung und Visualisierung von Energiedaten innerhalb der ROS2-Umgebung. Die Kommunikationstests zeigten für Zenoh bei niedrigen bis mittleren Datenraten eine stabile Datenübertragung mit geringen Paketverlusten unter den untersuchten Bedingungen.
-
-**Schwerpunkte:** Robotiksoftware, Systemintegration, Kommunikationsmiddleware, CAN/CANopen, Netzwerktests und Datenvisualisierung.
-
-[Projekt im Detail ansehen](/projects/zenoh-canopen/)
-
----
+    <p class="portfolio-subtitle">
+      Robotik · Robot Perception · Computer Vision · Machine Learning
+    </p>
 
 
-### 03 | Linienverfolgung und Streckenwahl mit einem Zumo-Roboter
+    <p>
+      Mein berufliches Ziel ist es, mich auf die Entwicklung
+      intelligenter Robotersysteme zu spezialisieren,
+      insbesondere an der Schnittstelle von Robotik,
+      Computer Vision und Machine Learning.
+      Dabei möchte ich in Forschung und Entwicklung (R&D)
+      an innovativen Lösungen für autonome Robotersysteme mitwirken.
+    </p>
+    
+    <p>
+      Durch mein Mechatronikstudium und meine praktischen Projekte
+      im Robotik-Club FRoST habe ich bereits Erfahrungen in
+      Robotiksoftware, Sensorintegration und der Entwicklung
+      realer Robotersysteme gesammelt.
+      Auf dieser Grundlage möchte ich meine fachliche Expertise
+      kontinuierlich ausbauen und mittelfristig
+      technische Führungsverantwortung übernehmen.
+    </p>
 
-**Teamprojekt (2 Personen)**
 
-**Technologien:** Simulink · Arduino · Reflexionssensorik · Robotersteuerung
+  </section>
 
-**Projektziel**
+  <h2>Ausgewählte Projekte</h2>
 
-Entwicklung einer Steuerung für einen Zumo-Roboter zur selbstständigen Linienverfolgung, Sackgassenerkennung und bevorzugten Auswahl schmaler Linien an Kreuzungen.
+  <div class="portfolio-projects">
 
-**Mein Beitrag**
+    <!-- PROJEKT 1: BACHELORARBEIT -->
 
-Entwicklung der Linienpositionserkennung und der Steuerungslogik zur Bestimmung der Fahrtrichtung sowie gemeinsame Umsetzung der Motoransteuerung.
+    <article class="portfolio-card">
 
-**Ergebnis**
+      <img
+        src="/projects/lidar-safety/images/Rover_with_LiDAR.jpg"
+        alt="Rover ARES mit 3D-LiDAR-Sensor"
+        loading="lazy">
 
-Erfolgreiche Linienverfolgung und Sackgassenerkennung mit akustischer Signalisierung beim Befahren schmaler Linien.
+      <div class="portfolio-card-content">
 
-**Schwerpunkte:** Mobile Robotik · Sensorverarbeitung · Modellbasierte Entwicklung mit Simulink · Robotersteuerung · Logische Fahrentscheidungen
+        <h3>Echtzeit-Sicherheitsarchitektur für mobile Robotersysteme</h3>
 
-[Projekt im Detail ansehen](/projects/zumo-line-follower/)
+        <p class="portfolio-tech">
+          ROS2 · Python · C++ · 3D-LiDAR · NVIDIA Jetson
+        </p>
 
----
+        <p>
+          Entwicklung und Evaluation einer Sicherheitsarchitektur
+          zur Erkennung von Hindernissen, Bewertung
+          von Kollisionsrisiken und automatischen
+          Anpassung der Fahrgeschwindigkeit.
+        </p>
 
-## Technische Kenntnisse
+        <a class="portfolio-link"
+           href="/projects/lidar-safety/">
+          Projekt ansehen →
+        </a>
 
-**Robotik & Systemintegration**
+      </div>
+    </article>
 
-ROS2 · Mobile Robotik · Sensorintegration · CAN/CANopen · Zenoh · DDS
+    <!-- PROJEKT 2: RES UND ZENOH -->
 
-**Programmierung & Entwicklungsumgebungen**
+    <article class="portfolio-card">
 
-Python · C · C++ · MATLAB/Simulink · Linux · Git
+      <img
+        src="/projects/zenoh-canopen/images/DEIN-BILD.jpg"
+        alt="Rover Energy System oder Versuchsaufbau"
+        loading="lazy">
 
-**Robot Perception & KI**
+      <div class="portfolio-card-content">
 
-3D-LiDAR · 3D-Objekterkennung · Punktwolkenverarbeitung · Computer Vision · Machine Learning
+        <h3>ROS2-Integration des Rover Energy Systems und Zenoh-Evaluation</h3>
 
-**Systementwicklung & Evaluation**
+        <p class="portfolio-tech">
+          ROS2 · Python · CAN/CANopen · Zenoh · PyQt6
+        </p>
 
-Softwarearchitektur · Risikobewertung · Experimentelle Tests · Datenanalyse · Fehlersuche
+        <p>
+          Wiederinbetriebnahme und Erweiterung eines
+          CANopen-ROS2-Gateways, Entwicklung eines
+          Groundstation-Widgets und Untersuchung
+          von Zenoh unter verschiedenen Netzwerkbedingungen.
+        </p>
 
----
+        <a class="portfolio-link"
+           href="/projects/zenoh-canopen/">
+          Projekt ansehen →
+        </a>
 
-## Methodische und persönliche Kompetenzen
+      </div>
+    </article>
 
-Analytisches Denken · Problemlösung · Systemdenken · Teamarbeit · Eigenständiges Arbeiten · Technische Kommunikation
+    <!-- PROJEKT 3: ZUMO-ROBOTER -->
 
----
+    <article class="portfolio-card">
 
-## Kontakt
+      <img
+        src="/projects/zumo-line-follower/images/zumo-robot.jpg"
+        alt="Zumo-Roboter für autonome Linienverfolgung"
+        loading="lazy">
 
-Weitere Informationen und Kontaktdaten sind über mein GitHub- und LinkedIn-Profil verfügbar.
+      <div class="portfolio-card-content">
+
+        <h3>Linienverfolgung und Streckenwahl mit einem Zumo-Roboter</h3>
+
+        <p class="portfolio-tech">
+          Simulink · Arduino · Reflexionssensorik
+        </p>
+
+        <p>
+          Entwicklung einer Robotersteuerung zur
+          selbstständigen Linienverfolgung,
+          Sackgassenerkennung und akustischen
+          Signalisierung beim Befahren schmaler Linien.
+        </p>
+
+        <a class="portfolio-link"
+           href="/projects/zumo-line-follower/">
+          Projekt ansehen →
+        </a>
+
+      </div>
+    </article>
+
+  </div>
+
+  <h2>Technische Kenntnisse</h2>
+
+  <div class="portfolio-skills">
+
+    <p>
+      <strong>Robotik & Systemintegration:</strong><br>
+      ROS2 · Mobile Robotik · Sensorintegration ·
+      CAN/CANopen · Zenoh
+    </p>
+
+    <p>
+      <strong>Programmierung & Entwicklung:</strong><br>
+      Python · C · C++ · MATLAB/Simulink · Linux · Git
+    </p>
+
+    <p>
+      <strong>Robot Perception & KI:</strong><br>
+      3D-LiDAR · 3D-Objekterkennung ·
+      Punktwolkenverarbeitung · Machine Learning
+    </p>
+
+    </div>
+  
+    <h2>Über mich</h2>
+  
+    <p>
+      Ich arbeite analytisch und lösungsorientiert und
+      interessiere mich besonders für die Verbindung
+      von Robotik, Computer Vision und Machine Learning.
+      Mein berufliches Ziel ist die Entwicklung und
+      Weiterentwicklung intelligenter Robotersysteme.
+    </p>
+  
+    <hr>
+  
+    <div class="portfolio-contact">
+
+    <h2>Kontakt</h2>
+
+    <p>
+      <a href="https://github.com/DEIN-USERNAME">
+        GitHub-Profil
+      </a>
+      ·
+      <a href="https://www.linkedin.com/in/DEIN-PROFIL/">
+        LinkedIn
+      </a>
+    </p>
+
+  </div>
+
+</div>
