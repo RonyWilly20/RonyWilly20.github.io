@@ -103,42 +103,151 @@ title: Robotics Engineering Portfolio
   text-align: center;
   padding: 15px 0 25px;
 }
+
+
+/* Robotik-Profil auf der Startseite */
+
+.robotics-intro {
+  max-width: 900px;
+  margin: 20px auto 50px;
+  text-align: center;
+}
+
+.robotics-eyebrow {
+  color: #159957;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.robotics-intro h1 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.25;
+  color: #243746;
+  margin: 15px 0 20px;
+}
+
+.robotics-lead {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.robotics-description {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.robotics-areas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.robotics-area {
+  background: #f5f7fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.robotics-area h3 {
+  font-size: 1rem;
+  margin: 0 0 8px;
+  color: #243746;
+}
+
+.robotics-area p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.robotics-growth {
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.robotics-project-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #159957;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .robotics-areas {
+    grid-template-columns: 1fr;
+  }
+}
+  
 </style>
 
 <div class="portfolio-home">
 
-  <section class="portfolio-intro">
+  
+<section class="portfolio-intro robotics-intro">
 
-    <h1>Robotik & intelligente Systeme</h1>
+  <p class="robotics-eyebrow">
+    MECHATRONIK · ROBOTICS R&D
+  </p>
 
-    <p class="portfolio-subtitle">
-      Robotik · Robot Perception · Computer Vision · Machine Learning
-    </p>
+  <h1>Robotik vom Wahrnehmen bis zum Handeln</h1>
+
+  <p class="robotics-lead">
+    Mein Ziel ist es, die vier Bereiche
+    Wahrnehmung, Navigation, Manipulation und
+    Mensch-Roboter-Interaktion praktisch zu beherrschen
+    und in intelligenten Robotersystemen zu verbinden.
+  </p>
+
+  <p class="robotics-description">
+    Meine bisherigen Projekte in der mobilen Robotik,
+    3D-LiDAR-Wahrnehmung, Robotiksoftware und
+    Mensch-Roboter-Interaktion bilden dafür
+    eine praktische Grundlage.
+  </p>
+
+  <div class="robotics-areas">
+
+    <div class="robotics-area">
+      <h3>Wahrnehmung</h3>
+      <p>3D-LiDAR · Objekterkennung</p>
+    </div>
+
+    <div class="robotics-area">
+      <h3>Navigation</h3>
+      <p>Linienverfolgung · Fahrsteuerung</p>
+    </div>
+
+    <div class="robotics-area">
+      <h3>Manipulation</h3>
+      <p>KINOVA · Bewegungssteuerung</p>
+    </div>
+
+    <div class="robotics-area">
+      <h3>Mensch-Roboter-Interaktion</h3>
+      <p>Sprachsteuerung · Groundstation</p>
+    </div>
+
+  </div>
+
+  <p class="robotics-growth">
+    <strong>Meine Weiterentwicklung:</strong>
+    Python · Machine Learning · Software Engineering
+  </p>
+
+  <a href="#projekte" class="robotics-project-link">
+    Meine Projekte ansehen &darr;
+  </a>
+
+</section>
 
 
-    <p>
-      Mein berufliches Ziel ist es, mich auf die Entwicklung
-      intelligenter Robotersysteme zu spezialisieren,
-      insbesondere an der Schnittstelle von Robotik,
-      Computer Vision und Machine Learning.
-      Dabei möchte ich in Forschung und Entwicklung (R&D)
-      an innovativen Lösungen für autonome Robotersysteme mitwirken.
-    </p>
-    
-    <p>
-      Durch mein Mechatronikstudium und meine praktischen Projekte
-      im Robotik-Club FRoST habe ich bereits Erfahrungen in
-      Robotiksoftware, Sensorintegration und der Entwicklung
-      realer Robotersysteme gesammelt.
-      Auf dieser Grundlage möchte ich meine fachliche Expertise
-      kontinuierlich ausbauen und mittelfristig
-      technische Führungsverantwortung übernehmen.
-    </p>
-
-
-  </section>
-
-  <h2>Ausgewählte Projekte</h2>
+  <h2 id="projekte">Ausgewählte Projekte</h2>
 
   <div class="portfolio-projects">
 
