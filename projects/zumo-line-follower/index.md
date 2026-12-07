@@ -78,7 +78,7 @@ Die entwickelten Funktionen wurden erfolgreich auf dem realen Roboter umgesetzt.
   playsinline
   style="width: 100%; max-width: 700px; height: 400px; object-fit: contain;">
   <source
-    src="/projects/zumo-line-follower/videos/Video line follower.mp4"
+    src="/projects/zumo-line-follower/images/Video line follower.mp4"
     type="video/mp4">
 </video>
 
