@@ -78,27 +78,28 @@ Die Integration ermöglicht die Bereitstellung und Visualisierung von Energiedat
 
 ---
 
-### 03 | Sprachgesteuerte Mensch-Roboter-Interaktion
 
-**Teamprojekt mit drei Personen**
+### 03 | Linienverfolgung und Streckenwahl mit einem Zumo-Roboter
 
-**Technologien:** MATLAB, KINOVA-Roboterarm, Sprachsteuerung
+**Teamprojekt (2 Personen)**
+
+**Technologien:** Simulink · Arduino · Reflexionssensorik · Robotersteuerung
 
 **Projektziel**
 
-Entwicklung eines Systems zur sprachbasierten Steuerung eines kollaborativen KINOVA-Roboterarms. Der Roboter sollte durch Sprachbefehle Objekte greifen und an einer definierten Position platzieren können.
+Entwicklung einer Steuerung für einen Zumo-Roboter zur selbstständigen Linienverfolgung, Sackgassenerkennung und bevorzugten Auswahl schmaler Linien an Kreuzungen.
 
 **Mein Beitrag**
 
-- Implementierung einer Geräuschfilterung zur Verarbeitung der Spracheingaben.
-- Entwicklung der Bewegungssteuerung unter Verwendung vorhandener Roboter-Package-Funktionen.
-- Integration der Komponenten in den gemeinsamen Projektablauf.
+Entwicklung der Linienpositionserkennung und der Steuerungslogik zur Bestimmung der Fahrtrichtung sowie gemeinsame Umsetzung der Motoransteuerung.
 
 **Ergebnis**
 
-Erfolgreiche Durchführung eines Greif- und Platzierungsvorgangs durch Sprachbefehle.
+Erfolgreiche Linienverfolgung und Sackgassenerkennung mit akustischer Signalisierung beim Befahren schmaler Linien.
 
-**Schwerpunkte:** Mensch-Roboter-Interaktion, Robotersteuerung, Signalverarbeitung und Teamarbeit.
+**Schwerpunkte:** Mobile Robotik · Sensorverarbeitung · Modellbasierte Entwicklung mit Simulink · Robotersteuerung · Logische Fahrentscheidungen
+
+[Projekt im Detail ansehen](/projects/zumo-line-follower/)
 
 ---
 
