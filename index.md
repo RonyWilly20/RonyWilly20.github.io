@@ -183,7 +183,84 @@ title: Robotics Engineering Portfolio
     grid-template-columns: 1fr;
   }
 }
+
+
+
+/* Über mich und technische Kenntnisse */
+
+.portfolio-profile {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 40px 0 45px;
+  align-items: stretch;
+}
+
+.profile-panel {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 26px;
+}
+
+.profile-panel h2 {
+  font-size: 1.35rem;
+  color: #243746;
+  margin: 0 0 22px;
+}
+
+.profile-panel > p {
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+.skill-group {
+  padding-bottom: 13px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.skill-group:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.skill-group h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #243746;
+  margin: 0 0 8px;
+}
+
+.skill-group p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #64748b;
+  margin: 0;
+}
+
+.skill-development h3 {
+  color: #159957;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+  .portfolio-profile {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .profile-panel {
+    padding: 20px;
+  }
+}
+
   
+
 </style>
 
 <div class="portfolio-home">
@@ -349,55 +426,101 @@ title: Robotics Engineering Portfolio
 
   </div>
 
+  
+<section class="portfolio-profile">
+
+  <!-- ÜBER MICH -->
+
+  <div class="profile-panel">
+
+    <h2>Über mich</h2>
+
+    <p>
+      Mein Hintergrund liegt in der Mechatronik.
+      In Hochschulprojekten und durch mein Engagement
+      im Robotik-Club FRoST habe ich praktische Erfahrung
+      in der Entwicklung und Integration von
+      Robotiksystemen gesammelt.
+    </p>
+
+    <p>
+      Ich arbeite analytisch, lösungsorientiert und
+      gerne im Team. Besonders motiviert mich,
+      technische Herausforderungen von der ersten
+      Idee bis zur praktischen Umsetzung und
+      Erprobung zu begleiten.
+    </p>
+
+    <p>
+      Mein beruflicher Schwerpunkt liegt langfristig
+      in der Forschung und Entwicklung
+      intelligenter Robotersysteme.
+    </p>
+
+  </div>
+
+  <!-- TECHNISCHE KENNTNISSE -->
+
+  <div class="profile-panel">
+
   <h2>Technische Kenntnisse</h2>
 
-  <div class="portfolio-skills">
-
-    <p>
-      <strong>Robotik & Systemintegration:</strong><br>
-      ROS2 · Mobile Robotik · Sensorintegration ·
-      CAN/CANopen · Zenoh
-    </p>
-
-    <p>
-      <strong>Programmierung & Entwicklung:</strong><br>
-      Python · C · C++ · MATLAB/Simulink · Linux · Git
-    </p>
-
-    <p>
-      <strong>Robot Perception & KI:</strong><br>
-      3D-LiDAR · 3D-Objekterkennung ·
-      Punktwolkenverarbeitung · Machine Learning
-    </p>
-
+    <div class="skill-group">
+      <h3>Robotik & Systemintegration</h3>
+      <p>
+        ROS2 · Mobile Robotik · CAN/CANopen ·
+        Zenoh · TF2
+      </p>
     </div>
-  
-    <h2>Über mich</h2>
-  
+
+    <div class="skill-group">
+      <h3>Programmierung & Werkzeuge</h3>
+      <p>
+        Python · C · C++ · MATLAB/Simulink ·
+        Linux · Git · PyQt6
+      </p>
+    </div>
+
+    <div class="skill-group">
+      <h3>Sensorik & Robot Perception</h3>
+      <p>
+        3D-LiDAR · Punktwolkenverarbeitung ·
+        3D-Objekterkennung · Objektverfolgung
+      </p>
+    </div>
+
+    <div class="skill-group skill-development">
+      <h3>Aktuell im Ausbau</h3>
+      <p>
+        Sensorfusion · Machine Learning ·
+        Computer Vision · Software Engineering
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<hr>
+
+<div class="portfolio-contact">
+
+  <h2>Kontakt</h2>
+
     <p>
-      Ich arbeite analytisch und lösungsorientiert und
-      interessiere mich besonders für die Verbindung
-      von Robotik, Computer Vision und Machine Learning.
-      Mein berufliches Ziel ist die Entwicklung und
-      Weiterentwicklung intelligenter Robotersysteme.
+      Interesse an meinen Projekten oder einem
+      fachlichen Austausch?
     </p>
   
-    <hr>
-  
-    <div class="portfolio-contact">
-
-    <h2>Kontakt</h2>
-
     <p>
       <a href="https://github.com/DEIN-USERNAME">
-        GitHub-Profil
+        GitHub
       </a>
-      ·
+      &nbsp;·&nbsp;
       <a href="https://www.linkedin.com/in/DEIN-PROFIL/">
         LinkedIn
       </a>
     </p>
-
-  </div>
 
 </div>
