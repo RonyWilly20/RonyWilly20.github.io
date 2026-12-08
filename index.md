@@ -507,7 +507,7 @@ title: Robotics Engineering Portfolio
     </p>
   
     <p>
-      &nbsp;·&nbsp;
+      &nbsp;
       <a href="https://www.linkedin.com/in/kwamou-william-512095264">
         LinkedIn
       </a>
