@@ -507,11 +507,8 @@ title: Robotics Engineering Portfolio
     </p>
   
     <p>
-      <a href="https://github.com/DEIN-USERNAME">
-        GitHub
-      </a>
       &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/in/DEIN-PROFIL/">
+      <a href="https://www.linkedin.com/in/kwamou-william-512095264">
         LinkedIn
       </a>
     </p>
