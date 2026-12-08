@@ -423,29 +423,32 @@ title: Robotics Engineering Portfolio
 
   <div class="profile-panel">
 
-    <h2>Über mich</h2>
-
+    
+  <h2>Über mich</h2>
+  
     <p>
-      Mein Hintergrund liegt in der Mechatronik.
-      In Hochschulprojekten und durch mein Engagement
-      im Robotik-Club FRoST habe ich praktische Erfahrung
-      in der Entwicklung und Integration von
-      Robotiksystemen gesammelt.
+      Mein fachlicher Hintergrund ist die Mechatronik.
+      Durch Hochschulprojekte und mein Engagement im
+      Robotik-Club FRoST habe ich praktische Erfahrung
+      in der Entwicklung, Integration und Erprobung
+      von Robotersystemen gesammelt.
+    </p>
+    
+    <p>
+      Ich arbeite analytisch und lösungsorientiert,
+      sowohl eigenständig als auch im Team.
+      Besonders motiviert mich, technische Herausforderungen
+      zu untersuchen, Lösungen zu entwickeln und ihre
+      Funktionsfähigkeit an realen Systemen zu überprüfen.
+    </p>
+    
+    <p>
+      Diese Erfahrungen bilden die Grundlage für meine
+      weitere fachliche Entwicklung im Bereich intelligenter
+      Robotersysteme und meine angestrebte Tätigkeit
+      in Forschung und Entwicklung.
     </p>
 
-    <p>
-      Ich arbeite analytisch, lösungsorientiert und
-      gerne im Team. Besonders motiviert mich,
-      technische Herausforderungen von der ersten
-      Idee bis zur praktischen Umsetzung und
-      Erprobung zu begleiten.
-    </p>
-
-    <p>
-      Mein beruflicher Schwerpunkt liegt langfristig
-      in der Forschung und Entwicklung
-      intelligenter Robotersysteme.
-    </p>
 
   </div>
 
