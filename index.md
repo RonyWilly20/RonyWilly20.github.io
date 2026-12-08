@@ -165,11 +165,6 @@ title: Robotics Engineering Portfolio
   color: #64748b;
 }
 
-.robotics-growth {
-  font-size: 0.95rem;
-  color: #334155;
-}
-
 .robotics-project-link {
   display: inline-block;
   margin-top: 15px;
@@ -311,11 +306,6 @@ title: Robotics Engineering Portfolio
     </div>
 
   </div>
-
-  <p class="robotics-growth">
-    <strong>Meine Weiterentwicklung:</strong>
-    Python · Machine Learning · Software Engineering
-  </p>
 
   <a href="#projekte" class="robotics-project-link">
     Meine Projekte ansehen &darr;
