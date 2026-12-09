@@ -442,7 +442,7 @@ title: Robotics Engineering Portfolio
     </p>
 
     <a class="portfolio-link"
-       href="/projects/kinova-voice-control/">
+       href="/projects/kinova-arm-voice-control/">
       Projekt ansehen &rarr;
     </a>
 
@@ -549,5 +549,9 @@ title: Robotics Engineering Portfolio
         LinkedIn
       </a>
     </p>
+    
+    </p>
+
+</div>
 
 </div>
