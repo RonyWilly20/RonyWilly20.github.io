@@ -254,11 +254,38 @@ title: Robotics Engineering Portfolio
   }
 }
 
+/* Name des Portfolio-Inhabers */
+
+.portfolio-owner {
+  text-align: center;
+  margin: 10px 0 25px;
+}
+
+.portfolio-owner a {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #159957;
+  text-decoration: none;
+}
+
+.portfolio-owner a:hover {
+  text-decoration: underline;
+}
   
 
 </style>
 
 <div class="portfolio-home">
+
+
+<div class="portfolio-owner">
+  <a
+    href="https://www.linkedin.com/in/kwamou-william-512095264"
+    target="_blank"
+    rel="noopener noreferrer">
+    William Kwamou
+  </a>
+</div>
 
   
 <section class="portfolio-intro robotics-intro">
