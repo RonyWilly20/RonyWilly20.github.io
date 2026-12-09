@@ -71,7 +71,7 @@ Das Projekt zeigt, wie Sprachverarbeitung und Robotersteuerung kombiniert werden
   playsinline
   style="width: 100%; max-width: 700px; max-height: 450px; object-fit: contain;">
   <source
-    src="/projects/kinova-voice-control/videos/Kinova Arm Cut final.mp4"
+    src="/projects/kinova-voice-control/images/Kinova Arm Cut final.mp4"
     type="video/mp4">
 </video>
 
