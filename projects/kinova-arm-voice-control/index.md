@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Sprachgesteuerte Mensch-Roboter-Interaktion
-permalink: /projects/kinova-voice-control/
+permalink: /projects/kinova-arm-voice-control/
 ---
 
 [← Zurück zum Portfolio](/)
