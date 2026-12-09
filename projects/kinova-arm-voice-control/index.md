@@ -14,7 +14,7 @@ permalink: /projects/kinova-arm-voice-control/
 
 <div style="text-align: center;">
   <img
-    src="/projects/kinova-voice-control/images/kinova arm bild.JPG"
+    src="/projects/kinova-arm-voice-control/images/kinova arm bild.JPG"
     alt="KINOVA-Roboterarm im Versuchsaufbau"
     style="width: 100%; max-width: 500px; height: auto;">
 </div>
@@ -71,7 +71,7 @@ Das Projekt zeigt, wie Sprachverarbeitung und Robotersteuerung kombiniert werden
   playsinline
   style="width: 100%; max-width: 700px; max-height: 450px; object-fit: contain;">
   <source
-    src="/projects/kinova-voice-control/images/Kinova Arm Cut final.mp4"
+    src="/projects/kinova-arm-voice-control/images/Kinova Arm Cut final.mp4"
     type="video/mp4">
 </video>
 
