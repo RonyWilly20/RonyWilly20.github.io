@@ -8,9 +8,11 @@ permalink: /projects/kinova-arm-voice-control/
 
 # Sprachgesteuerte Mensch-Roboter-Interaktion mit einem KINOVA-Roboterarm
 
-**Hochschulprojekt | Teamprojekt (3 Personen)**
+**Hochschulprojekt \| Teamprojekt (3 Personen)**
 
 **Technologien:** MATLAB · KINOVA-Roboterarm · Sprachverarbeitung · Signalverarbeitung · Robotersteuerung
+
+---
 
 <div style="text-align: center;">
   <img
@@ -20,8 +22,6 @@ permalink: /projects/kinova-arm-voice-control/
 </div>
 
 *Der verwendete KINOVA-Roboterarm.*
-
----
 
 ## Das Projekt
 
