@@ -550,7 +550,6 @@ title: Robotics Engineering Portfolio
       </a>
     </p>
     
-    </p>
 
 </div>
 
