@@ -421,7 +421,7 @@ title: Robotics Engineering Portfolio
 <article class="portfolio-card">
 
   <img
-    src="/projects/kinova-voice-control/images/kinova-robot.jpg"
+    src="/projects/kinova-arm-voice-control/images/kinova arm bild.JPG"
     alt="KINOVA-Roboterarm im Versuchsaufbau"
     loading="lazy">
 
