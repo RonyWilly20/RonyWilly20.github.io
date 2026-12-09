@@ -415,29 +415,30 @@ title: Robotics Engineering Portfolio
     </article>
 
     
+
 <!-- PROJEKT 4: KINOVA-ROBOTERARM -->
 
 <article class="portfolio-card">
 
-    <img
-      src="/projects/kinova-voice-control/images/kinova-robot.jpg"
-      alt="KINOVA-Roboterarm im Versuchsaufbau"
-      loading="lazy">
-  
-    <div class="portfolio-card-content">
+  <img
+    src="/projects/kinova-voice-control/images/kinova-robot.jpg"
+    alt="KINOVA-Roboterarm im Versuchsaufbau"
+    loading="lazy">
+
+  <div class="portfolio-card-content">
 
     <h3>Sprachgesteuerte Mensch-Roboter-Interaktion</h3>
 
     <p class="portfolio-tech">
-      MATLAB · KINOVA · Signalverarbeitung · Robotersteuerung
+      MATLAB · KINOVA · Sprachverarbeitung · Robotersteuerung
     </p>
 
     <p>
-      Entwicklung einer Sprachsteuerung für einen
-      kollaborativen KINOVA-Roboterarm zur Ausführung
-      von Greif- und Platzierungsvorgängen.
-      Mein Beitrag umfasste die Geräuschfilterung
-      und die Bewegungssteuerung des Roboterarms mit vordefinierten Funktionen.
+      Entwicklung eines Systems zur Sprachsteuerung eines
+      KINOVA-Roboterarms. Nach einer anfänglichen manuellen
+      Führung sollte der Roboter mehrere aufeinanderfolgende
+      Aufgaben zur Handhabung einer Flasche durch einzelne
+      Sprachbefehle ausführen.
     </p>
 
     <a class="portfolio-link"
