@@ -12,6 +12,15 @@ permalink: /projects/kinova-voice-control/
 
 **Technologien:** MATLAB · KINOVA-Roboterarm · Sprachverarbeitung · Signalverarbeitung · Robotersteuerung
 
+<div style="text-align: center;">
+  <img
+    src="/projects/kinova-voice-control/images/kinova arm bild.JPG"
+    alt="KINOVA-Roboterarm im Versuchsaufbau"
+    style="width: 100%; max-width: 500px; height: auto;">
+</div>
+
+*Der verwendete KINOVA-Roboterarm.*
+
 ---
 
 ## Das Projekt
@@ -53,17 +62,6 @@ Das Projekt zeigt, wie Sprachverarbeitung und Robotersteuerung kombiniert werden
 
 ## Projekteinblicke
 
-### Der KINOVA-Roboterarm
-
-<div style="text-align: center;">
-  <img
-    src="/projects/kinova-voice-control/images/kinova-robot.jpg"
-    alt="KINOVA-Roboterarm im Versuchsaufbau"
-    style="width: 100%; max-width: 500px; height: auto;">
-</div>
-
-*Der verwendete KINOVA-Roboterarm.*
-
 ### Demonstration der Sprachsteuerung
 
 <video
@@ -73,7 +71,7 @@ Das Projekt zeigt, wie Sprachverarbeitung und Robotersteuerung kombiniert werden
   playsinline
   style="width: 100%; max-width: 700px; max-height: 450px; object-fit: contain;">
   <source
-    src="/projects/kinova-voice-control/videos/kinova-demo.mp4"
+    src="/projects/kinova-voice-control/videos/Kinova Arm Cut final.mp4"
     type="video/mp4">
 </video>
 
