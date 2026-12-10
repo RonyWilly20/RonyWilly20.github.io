@@ -277,16 +277,6 @@ title: Robotics Engineering Portfolio
 
 <div class="portfolio-home">
 
-
-<div class="portfolio-owner">
-  <a
-    href="https://www.linkedin.com/in/kwamou-william-512095264"
-    target="_blank"
-    rel="noopener noreferrer">
-    William Kwamou
-  </a>
-</div>
-
   
 <section class="portfolio-intro robotics-intro">
 
